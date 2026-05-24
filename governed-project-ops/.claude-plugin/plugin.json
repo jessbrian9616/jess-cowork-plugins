@@ -1,0 +1,5 @@
+{
+  "name": "governed-project-ops",
+  "version": "0.4.0",
+  "description": "Operating patterns for governed solo and small-team projects. Six skills: session-brief (opens every session with a 60-second status briefing), session-close (updates STATUS.md at session end with current state and priorities), web-deploy-verify (verifies a web deploy reached production correctly with cache header checks and image rendering audit), skill-self-audit (quarterly review of the user's skill set against current best practices, flags drift and gaps), connector-risk-audit (continuous risk and threat audit gate for connector and MCP use, grounded in OWASP LLM Top 10 2025, NIST AI RMF + GenAI Profile, Anthropic agentic-safety guidance, and Zapier MCP per-action model), ai-automation-safety (ACTIVE 2026-05-03; cross-project AI and automation safety layer applying five expert-consensus rules and four operating additions). Generic across projects, reads context dynamically from project governance files."
+}

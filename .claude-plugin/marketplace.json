@@ -1,0 +1,16 @@
+{
+  "name": "jess-cowork-plugins",
+  "owner": {
+    "name": "Jess Hilbert"
+  },
+  "plugins": [
+    {
+      "name": "governed-project-ops",
+      "source": {
+        "source": "current",
+        "subfolder": "governed-project-ops"
+      },
+      "description": "Cross-project governance skills for solo and small-team work. Nine skills: session-brief, session-close, web-deploy-verify, skill-self-audit, connector-risk-audit, ai-automation-safety, image-audit, site-content-audit, pre-push-verify. Standards grounded in primary sources (web.dev, MDN, Cloudflare, W3C WAI, OWASP LLM Top 10 2025, NIST AI RMF) with 90-day source re-verify cadence."
+    }
+  ]
+}
